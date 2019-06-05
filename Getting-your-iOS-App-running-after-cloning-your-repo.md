@@ -1,9 +1,10 @@
-
+### First step
 
 After cloning the repo enter into the `../ios` subfolder in your terminal and run the `pod install` command. 
 
 
-There are three ways to run the iOS app as a developer: 
+### There are three ways to run the iOS app as a developer: 
+
 (1) Running two terminal commands: `expo start` in one window and then, in another window, run `react-native run-ios`
 
 (2) Run `expo start` in the terminal from within the top `lotwing-mobile` folder and then click the play/run button in the XCode xcworkspace (not the xcodeproj) once `expo start` has finished running.
